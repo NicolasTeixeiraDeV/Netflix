@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Netflix</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/0/08/Netflix_2015_logo.svg" alt="Netflix" class="logo">
+    </header>
+
+    <section id="profile-screen" class="view active">
+        <div class="content-wrapper">
+            <h1>Quem está assistindo?</h1>
+            <div class="profiles-grid">
+                <div class="profile-card" data-user="Nicolas">
+                    <div class="avatar-box"><img src="./assets/perfil 1.jpeg" alt="Nicolas"></div>
+                    <span>Nicolas</span>
+                </div>
+                <div class="profile-card" data-user="Carol">
+                    <div class="avatar-box"><img src="./assets/perfil 2.jpg" alt="Carol"></div>
+                    <span>Carol</span>
+                </div>
+                <div class="profile-card add-profile">
+                    <div class="avatar-box"><div class="plus-icon">+</div></div>
+                    <span>Adicionar</span>
+                </div>
+            </div>
+            <button class="btn-manage">Gerenciar Perfis</button>
+        </div>
+    </section>
+
+    <section id="browse-screen" class="view">
+        <div class="hero-banner">
+            <div class="hero-content">
+                <h2 id="user-name">Olá, Nicolas</h2>
+                <p>Retome sua maratona de onde parou. Novos episódios disponíveis.</p>
+                <div class="hero-btns">
+                    <button class="btn-play">▶ Assistir</button>
+                    <button class="btn-info">ⓘ Mais Info</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="movie-section">
+            <h3>Em Alta</h3>
+            <div class="movie-grid">
+                <div class="movie-item"><img src="./assets/stranger things.jpg"></div>
+                <div class="movie-item"><img src="./assets/the good doctor.jpg"></div>
+                <div class="movie-item"><img src="./assets/naruto.jpg"></div>
+                <div class="movie-item"><img src="./assets/sonic 3.jpg"></div>
+            </div>
+        </div>
+    </section>
+
+    <script src="index.js"></script>
+</body>
+</html> 
